@@ -1,0 +1,9 @@
+.App {
+  text-align: left;
+}
+
+/* Asegurar que el contenido no quede detrás del header fixed */
+main {
+  position: relative;
+  z-index: 1;
+}
